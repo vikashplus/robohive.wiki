@@ -3,4 +3,4 @@ Hand Manipulation Suite
 - [ ] Can custom `get_env_state` and `set_env_state` be replaced with the default versions in `env_base`?
 
 utils 
-- [ ] Consolidate all path utils in one file. Currently they are split in three place -- viz_paths, render_paths, path_utils.
+- [x] Consolidate all path utils in one file. Currently they are split in three place -- viz_paths, render_paths, path_utils.

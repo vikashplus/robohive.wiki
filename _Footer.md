@@ -1,1 +1,1 @@
-RoboHive's Robot class
+RoboHive: A unified framework for robot learning

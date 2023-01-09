@@ -1,5 +1,5 @@
-# Environment(env)
-RoboHive tasks are formulated as MPD environments, which are exposed using OpenAI gym API. In addition to them being feature complete in terms of gym environments, Robohive environment supports features that make the robohive ecosystem unique for Simulation as well as real world robotics. Below is a summary of Robohive features 
+# Features
+RoboHive tasks are formulated as MPD environments, which are exposed using OpenAI gym API. In addition to them being feature complete in terms of gym environments, Robohive environment supports necessary features that make the robohive ecosystem unique for simulation as well as real world robotics. Below is a summary of Robohive features 
 - Gym API
 - Large diversity of tasks 
 - Physically realistic task and scene simulation.

@@ -2,5 +2,5 @@
 <img width="1078" alt="RoboHive Overview" src="https://user-images.githubusercontent.com/12837145/211331706-59dc7f94-f6cd-4eed-9e2e-3139d2e39e1e.png">
 
 - Developments happen in `v0.xdev` branch.
-- `v0.xdev` branch upon completion gets tagged and is made available as `v0.x` pre-release 
+- `v0.xdev` branch upon completion gets tagged and is made available as `v0.x` pre-release [here](https://github.com/vikashplus/mj_envs/releases)
 - All pre-releases comes with a set of pre-trained baselines which are available [here](https://github.com/vikashplus/mjrl_dev/tree/redesign/mjrl_dev/agents)

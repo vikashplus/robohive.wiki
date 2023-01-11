@@ -4,3 +4,7 @@ Hand Manipulation Suite
 
 utils 
 - [x] Consolidate all path utils in one file. Currently they are split in three place -- viz_paths, render_paths, path_utils.
+
+Myo 
+- [ ] harmonize the reorient and baoding between the myochallenge and non myochallenge 
+- [ ] Add success visual indicators to the pan env.

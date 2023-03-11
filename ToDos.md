@@ -1,3 +1,10 @@
+# ChangeLog 
+v0.5 
+- `env_base` refactored to better support visual tasks. Each envs now supports `get_obs`, `get_proprioception`, and `get_exteroception`. Note get_exteroception() has to be explicitly called for `self.extero_dct` to update.
+- 
+
+
+# ToDos
 Hand Manipulation Suite 
 - [ ] Change baoding envs to use xml models instead of precompiled mjb models.
 - [ ] Can custom `get_env_state` and `set_env_state` be replaced with the default versions in `env_base`?

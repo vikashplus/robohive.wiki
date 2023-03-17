@@ -17,3 +17,7 @@ utils
 Myo 
 - [ ] harmonize the reorient and baoding between the myochallenge and non myochallenge 
 - [ ] Add success visual indicators to the pan env.
+
+Robot
+- [ ] Add a simpler robot class 
+- [ ] Merge real time gain updating on [Hardware_franka](https://github.com/vikashplus/mj_envs/pull/44/files)

@@ -1,4 +1,4 @@
-`mj_envs` is a codename for beta phase of project `RoboHive`. 
+Project `RoboHive` is in its beta phase. We are seeking early adopter for providing feedback. 
 <img width="1078" alt="RoboHive Overview" src="https://user-images.githubusercontent.com/12837145/211331706-59dc7f94-f6cd-4eed-9e2e-3139d2e39e1e.png">
 
 - Developments happen in `v0.xdev` branch.

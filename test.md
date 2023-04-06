@@ -1,1 +1,1 @@
-{{ robohive/blob/master/README.md }}
+![](https://raw.githubusercontent.com/vikashplus/robohive/master/README.md)

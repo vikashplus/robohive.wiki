@@ -1,5 +1,5 @@
-Project `RoboHive` is in its beta phase. We are seeking early adopters for providing feedback. 
-<img width="1078" alt="RoboHive Overview" src="https://user-images.githubusercontent.com/12837145/211331706-59dc7f94-f6cd-4eed-9e2e-3139d2e39e1e.png">
+Project `RoboHive` is in its beta phase. We are seeking early adopters to provide feedback. 
+![image](https://github.com/vikashplus/robohive/assets/12837145/49fc1b7b-18da-465d-9894-f4a4e82f1302)
 
 - Checkout [released tags](https://github.com/vikashplus/robohive/releases) for stable releases
 - `main` branch points to the latest stable tag
